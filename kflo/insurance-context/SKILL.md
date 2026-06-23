@@ -1,3 +1,8 @@
+---
+name: insurance-context
+description: Insurance vertical context for K-FLO, covering agent routes, client follow-ups, retention opportunities, application lifecycle, and insurance-safe language rules.
+---
+
 # K-FLO Insurance Context Skill
 
 ## Purpose

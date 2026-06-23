@@ -1,0 +1,13 @@
+{
+  "default": true,
+  // Allow multiple top-level headings (templates use different structure)
+  "MD025": false,
+  // Allow bare URLs
+  "MD034": false,
+  // Line length — disabled since skill docs are prose-heavy
+  "MD013": false,
+  // Allow inline HTML (rare but occasionally useful)
+  "MD033": false,
+  // Allow duplicate headings across different nesting levels
+  "MD024": { "siblings_only": true }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "skill-stacks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable AI skills and operating playbooks",
+  "scripts": {
+    "test": "node --test tests/structure.test.mjs tests/frontmatter.test.mjs tests/links.test.mjs tests/templates.test.mjs",
+    "test:structure": "node --test tests/structure.test.mjs",
+    "test:frontmatter": "node --test tests/frontmatter.test.mjs",
+    "test:links": "node --test tests/links.test.mjs",
+    "test:templates": "node --test tests/templates.test.mjs",
+    "lint:md": "markdownlint '**/*.md' --ignore node_modules",
+    "lint:md:fix": "markdownlint '**/*.md' --ignore node_modules --fix",
+    "validate": "npm run lint:md && npm test"
+  },
+  "devDependencies": {
+    "markdownlint-cli": "^0.43.0"
+  }
+}

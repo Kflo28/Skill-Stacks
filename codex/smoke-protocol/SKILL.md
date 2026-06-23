@@ -1,3 +1,8 @@
+---
+name: smoke-protocol
+description: UI smoke testing protocol for verifying app loads, core pages render, and key user flows work after UI, workflow, or routing changes.
+---
+
 # UI Smoke Protocol Skill
 
 ## Purpose

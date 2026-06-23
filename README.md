@@ -23,6 +23,11 @@ kflo/
   insurance-context/
   forecasting-trends/
   communication-drafts/
+  conversation-memory-and-action-followthrough/
+
+skills/
+  findery-listing/
+  kflo-review/
 
 templates/
   smoke-report.md
@@ -52,6 +57,14 @@ Start here:
 - `kflo/insurance-context/SKILL.md`
 - `kflo/forecasting-trends/SKILL.md`
 - `kflo/communication-drafts/SKILL.md`
+- `kflo/conversation-memory-and-action-followthrough/SKILL.md`
+
+## Cross-Platform Skills
+
+Skills that span multiple products or workflows.
+
+- `skills/findery-listing/SKILL.md`
+- `skills/kflo-review/SKILL.md`
 
 ## Initial Skill Stack
 

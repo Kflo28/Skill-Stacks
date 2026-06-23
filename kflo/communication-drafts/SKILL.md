@@ -1,3 +1,8 @@
+---
+name: communication-drafts
+description: Communication drafting logic for K-FLO, covering customer updates, crew notices, change order approvals, review requests, and vertical-safe message templates.
+---
+
 # K-FLO Communication Drafts Skill
 
 ## Purpose

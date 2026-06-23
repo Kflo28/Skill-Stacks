@@ -1,3 +1,8 @@
+---
+name: supabase-rls-grants
+description: Supabase migration review skill covering RLS policies, Data API grants, role-based access control, storage bucket policies, and verification SQL patterns.
+---
+
 # Supabase RLS and Data API Grants Skill
 
 ## Purpose

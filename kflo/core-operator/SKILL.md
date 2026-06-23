@@ -1,3 +1,8 @@
+---
+name: core-operator
+description: Universal operating logic for the K-FLO in-app assistant, defining response patterns, approval gates, vertical separation, and output quality rules shared across all verticals.
+---
+
 # K-FLO Core Operator Skill
 
 ## Purpose

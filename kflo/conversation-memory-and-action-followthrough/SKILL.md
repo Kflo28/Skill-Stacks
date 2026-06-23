@@ -1,3 +1,8 @@
+---
+name: conversation-memory-and-action-followthrough
+description: Working memory and action followthrough logic for K-FLO, covering context resolution, staged vs saved state, reminder preferences, and multi-turn conversational commands.
+---
+
 # K-FLO Conversation Memory and Action Followthrough Skill
 
 ## Purpose

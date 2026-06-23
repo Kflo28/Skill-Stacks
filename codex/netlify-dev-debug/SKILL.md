@@ -1,3 +1,8 @@
+---
+name: netlify-dev-debug
+description: Debug guide for local Netlify Dev, Vite, and Gmail function issues during K-FLO development, covering port collisions, MIME errors, and correct dev lane selection.
+---
+
 # Netlify Dev Debug Skill
 
 ## Purpose

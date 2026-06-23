@@ -1,3 +1,8 @@
+---
+name: kflo-codex-build-discipline
+description: Build discipline rules for Codex when modifying K-FLO code, covering verification baselines, no-deploy/no-commit gates, reporting format, and scope control.
+---
+
 # K-FLO Codex Build Discipline Skill
 
 ## Purpose

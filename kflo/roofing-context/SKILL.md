@@ -1,3 +1,8 @@
+---
+name: roofing-context
+description: Roofing and exteriors vertical context for K-FLO, covering field workflows, change orders, document readiness, closeout, and customer/crew communication rules.
+---
+
 # K-FLO Roofing Context Skill
 
 ## Purpose

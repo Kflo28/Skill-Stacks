@@ -1,3 +1,8 @@
+---
+name: forecasting-trends
+description: Trend detection and operational forecasting for K-FLO, covering stale work signals, risk patterns, revenue leaks, and careful fact-vs-inference language.
+---
+
 # K-FLO Forecasting and Trend Skill
 
 ## Purpose
